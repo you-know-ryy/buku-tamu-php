@@ -1,0 +1,381 @@
+/* style.css */
+/* ini buat halaman tampilan login dan register */
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6; /* abu abu lembut */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;  /* vertikal center */
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 400px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+input, textarea, button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    background: #2563eb; /* biru */
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e40af; /* biru lebih gelap */
+}
+
+/* index.php */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #e9ecef;
+    padding-top: 70px; /* offset supaya konten ga ketutup navbar */
+}
+
+/* Navbar fixed (DIAM ketika halaman di-scroll) */
+.navbar {
+    position: fixed; /* KUNCI: Membuat Navbar diam */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    color: white;
+    padding: 15px 20px; 
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.nav-brand {
+    font-size: 1.8em; 
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px; 
+}
+
+.nav-button {
+    text-decoration: none;
+    color: white; 
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.nav-button:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-1px);
+}
+
+/* Container utama tabel */
+.table-container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    padding: 30px;
+    width: 90%; 
+    max-width: 1200px; 
+    margin: 20px auto 40px auto;
+}
+
+/* Kontainer yang membuat ISI TABEL bisa di-scroll */
+.table-responsive {
+    overflow-x: auto; /* Untuk scroll horizontal */
+    max-height: 400px; /* KUNCI: Tentukan tinggi maksimal, lalu scroll vertikal */
+    overflow-y: auto; /* KUNCI: Aktifkan scroll vertikal */
+}
+
+.table-container h2 {
+    margin-top: 0;
+}
+
+.table-container table {
+    width: 100%;
+    border-collapse: separate; 
+    border-spacing: 0;
+}
+
+.table-container th, 
+.table-container td {
+    padding: 15px 20px;
+    text-align: left;
+    border: none; 
+}
+
+/* Header Tabel (thead th) - DIJADIKAN STICKY */
+.table-container thead th {
+    background-color: #007bff; 
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 0.5px;
+    
+    /* KUNCI: Membuat Header Tabel DIAM saat .table-responsive di-scroll */
+    position: sticky;
+    top: 0; 
+    z-index: 10; 
+}
+
+/* Pastikan border-radius untuk sudut atas tetap ada pada thead th */
+.table-container thead tr th:first-child {
+    border-top-left-radius: 8px;
+}
+.table-container thead tr th:last-child {
+    border-top-right-radius: 8px;
+}
+
+.table-container tbody tr {
+    transition: background-color 0.3s;
+    border-bottom: 1px solid #dee2e6; 
+}
+
+.table-container tbody tr:last-child {
+    border-bottom: none;
+}
+
+.table-container tbody tr:hover {
+    background-color: #e2f0ff; 
+    cursor: pointer;
+}
+
+.table-container tbody tr:nth-child(even) {
+    background-color: #f8f9fa; 
+}
+
+.table-container tbody tr:hover td {
+    color: #333;
+}
+/* lupa password */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    width: 380px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1e40af;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    width: 95%;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* delete&edit */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+}
+
+h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  transition: border 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+button {
+  display: inline-block;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-update {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-update:hover {
+  background: #1d4ed8;
+}
+
+.btn-delete {
+  background: #dc2626;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #b91c1c;
+}
+
+.btn-cancel {
+  background: #6b7280;
+  color: white;
+  margin-left: 10px;
+}
+
+.btn-cancel:hover {
+  background: #4b5563;
+}
+
+.actions {
+  text-align: center;
+}
+
+/* simpan.css */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+h2 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 16px;
+  color: #374151;
+  margin-bottom: 20px;
+}
+
+.success {
+  color: #16a34a;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.error {
+  color: #dc2626;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+a.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a.btn:hover {
+  background: #1d4ed8;
+}
